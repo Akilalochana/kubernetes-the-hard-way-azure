@@ -1,0 +1,30 @@
+
+# Private keys and certificates
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+
+# Kubernetes credentials
+*.kubeconfig
+admin.kubeconfig
+kubeconfig
+
+# Kubernetes encryption secrets
+encryption-config.yaml
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Azure credentials and local state
+*.tfstate
+*.tfstate.*
+.azure/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
