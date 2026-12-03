@@ -17,15 +17,53 @@ The main objective was to understand how various Kubernetes components interact,
 
 This is a learning-focused implementation and is not intended for production-ready Kubernetes deployment.
 
-## 🏗️ Cluster Architecture
+## Architecture & Technical Diagrams
 
-The environment consists of four Debian-based Azure Virtual Machines:
+This section provides visual representations of the Azure infrastructure and Kubernetes cluster implementation.
 
-- One Jumpbox for administration.
-- One Control Plane node.
-- Two Worker Nodes.
+### 1. Azure Infrastructure Architecture
 
-![Cluster Architecture](diagrams/architecture.png)
+Illustrates the four Azure virtual machines, including the Jumpbox, Control Plane, and two Worker Nodes.
+
+![Azure Kubernetes Architecture](diagrams/architecture.png)
+
+### 2. Kubernetes Pod Networking
+
+Illustrates the worker node network configuration, Pod CIDR allocations, CNI configuration, and verified Nginx Service access paths.
+
+![Kubernetes Pod Networking](diagrams/networking.png)
+
+### 3. Kubernetes Authentication & PKI
+
+Illustrates the Certificate Authority (CA), Kubernetes client certificates, API Server authentication, kubelet authentication, and RBAC authorization.
+
+![Kubernetes Authentication Architecture](diagrams/authentication.png)
+
+## Verification Evidence
+
+The following screenshots demonstrate the successful implementation
+and verification of the Kubernetes cluster.
+
+### 1. Cluster Overview
+
+Shows both worker nodes in Ready state and the Kubernetes version.
+
+![Cluster Overview](screenshots/cluster-overview.png)
+
+### 2. Control Plane Services
+
+Shows the active status of the Kubernetes control plane services
+and etcd.
+
+![Control Plane](screenshots/control-plane.png)
+
+### 3. Nginx Service Test
+
+Shows the running Nginx Pod, NodePort Service, and successful
+HTTP 200 response.
+
+![Nginx Service Test](screenshots/nginx-service-test.png)
+
 
 ### Infrastructure Overview
 
