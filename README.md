@@ -232,10 +232,10 @@ kubernetes-the-hard-way-azure/
 │   └── architecture.png
 │
 ├── screenshots/
-│   ├── azure-infrastructure/
-│   ├── control-plane/
-│   ├── worker-nodes/
-│   └── smoke-tests/
+│   ├── azure-vm-overview.png
+│   ├── cluster-overview.png
+│   ├── control-plane.png
+│   └── nginx-service-test.png
 │
 └── scripts/
     └── verify-cluster.sh
