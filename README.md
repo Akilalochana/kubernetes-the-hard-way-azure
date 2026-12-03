@@ -259,8 +259,8 @@ Through this implementation, I gained practical experience in:
 
 Computer Science Undergraduate | Cloud & DevOps Enthusiast
 
-- GitHub: [Your GitHub Profile](https://github.com/Akilalochana)
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/akilalochana/)
+- GitHub: [Akila Lochana](https://github.com/Akilalochana)
+- LinkedIn: [Akila Lochana](https://www.linkedin.com/in/akilalochana/)
 
 ## 🙏 Acknowledgements
 
