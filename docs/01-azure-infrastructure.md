@@ -29,12 +29,25 @@ The environment contains four virtual machines with separate responsibilities.
 | Memory | Approximately 1.9 GiB per VM |
 | Disk | 30 GB per VM |
 | Kubernetes Version | v1.32.3 |
+| Azure rrgio | East US |
+| Azure VM Size | Standard_F1als_v7 |
 
 ## 3. Virtual Network and Private Networking
 
-The virtual machines communicate using their private IP addresses.
+All four virtual machines are deployed within the same Azure Virtual Network, allowing them to communicate using their private IP addresses.
 
-The following private IP assignments were used:
+### Azure Network Configuration
+
+| Property | Configuration |
+|---|---|
+| Resource Group | `rg-kubernetes-lab` |
+| Azure Region | East US |
+| Virtual Network | `vnet-eastus-1` |
+| VNet Address Space | `172.16.0.0/16` |
+| Subnet | `snet-eastus-1` |
+| Subnet Address Range | `172.16.0.0/24` |
+
+### Private IP Assignments
 
 | Machine | Private IP |
 |---|---|
@@ -43,18 +56,16 @@ The following private IP assignments were used:
 | Worker Node 0 | `172.16.0.6` |
 | Worker Node 1 | `172.16.0.7` |
 
-Hostnames were configured to make communication between the machines easier.
+### Kubernetes Pod CIDRs
 
-The Kubernetes worker nodes were assigned separate Pod CIDR ranges:
+Separate Pod CIDR ranges were assigned to the worker nodes:
 
 | Worker Node | Pod CIDR |
 |---|---|
 | node-0 | `10.200.0.0/24` |
 | node-1 | `10.200.1.0/24` |
 
-The Pod CIDRs are used for assigning IP addresses to Pods running on the respective worker nodes.
-
-> Note: The Azure Virtual Network and subnet address ranges will be documented after verifying their actual configuration in the Azure Portal.
+The Azure VNet and subnet provide the private network for communication between virtual machines, while the Pod CIDRs identify the IP address ranges allocated to Pods on each worker node.
 
 ## 4. SSH Access and Network Security Groups
 
