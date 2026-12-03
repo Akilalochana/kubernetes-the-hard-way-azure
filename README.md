@@ -78,7 +78,14 @@ HTTP 200 response.
 **Operating System:** Debian GNU/Linux 12 (Bookworm)  
 **Kubernetes Version:** v1.32.3
 
-*Note: The Azure Virtual Network address range and additional network configuration details will be documented in the infrastructure guide.*
+**Azure Network Configuration**
+
+- Resource Group: `rg-kubernetes-lab`
+- Region: `East US`
+- Virtual Network: `vnet-eastus-1`
+- VNet Address Space: `172.16.0.0/16`
+- Subnet: `snet-eastus-1`
+- Subnet Range: `172.16.0.0/24`
 
 ## ⚙️ Technology Stack
 
